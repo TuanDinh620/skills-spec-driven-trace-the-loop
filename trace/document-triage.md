@@ -7,29 +7,30 @@ to check your work.
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
-| Requirement | |
-| Scenario | |
-| Feature | |
-| Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Intent | Brief prompt: "Classify each document with a confidence score; auto-route confident ones, send the rest to people." |
+| Requirement | 003-FR-004: auto-route only non-Other documents at or above their type's threshold; the rest go to human review with a reason |
+| Scenario | 003-US1-AS1: claim forms at 0.96 and 0.72 against a 0.90 threshold |
+| Feature | features/document-triage.feature, "Confidence determines who routes a claim form" (0.96, 0.90 and 0.72) |
+| Code | src/document-triage.js, triageDocument: confidence < threshold sends the document to human-review |
+| Evidence | npm run test:bdd -- --tags @003-US1-AS1: 3 scenarios (3 passed) |
+| Not proven by the evidence | That a document sent to human review carries a reason, and that Operations can change a type's threshold (003-FR-005) |
 
 ## Trace 2
+ID 003-US4-AS3
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
-| Requirement | |
-| Scenario | |
+| Intent | process appeal timely|
+| Requirement | Auto route non other documents only|
+| Scenario | Appeal comes in late at night|
 | Feature | |
 | Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Evidence | 1 scenario (1 passed)3 steps (3 passed)|
+| Not proven by the evidence | its clock starts at 11:40 p.m. and the on-call queue is notified.|
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:**
+- **Scenario with no automated evidence:** 003-FR-001-review
+- **Why it matters:** it will cause incorrect routing
+- **Unconfirmed capability:** something will not work
+- **Who could confirm it:** someone will need to confirm it
