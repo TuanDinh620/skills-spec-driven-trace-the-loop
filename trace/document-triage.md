@@ -26,7 +26,7 @@ ID 003-US4-AS3
 | Feature | |
 | Code | |
 | Evidence | 1 scenario (1 passed)3 steps (3 passed)|
-| Not proven by the evidence | its deadline clock starts at 2026-11-21T23:40:00Z|
+| Not proven by the evidence | its clock starts at 11:40 p.m. and the on-call queue is notified.|
 
 ## Gaps
 
