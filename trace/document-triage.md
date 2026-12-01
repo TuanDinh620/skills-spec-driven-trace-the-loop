@@ -26,7 +26,7 @@ ID 003-US4-AS3
 | Feature | |
 | Code | |
 | Evidence | 1 scenario (1 passed)3 steps (3 passed)|
-| Not proven by the evidence | unreadable document should rout to human|
+| Not proven by the evidence | its deadline clock starts at 2026-11-21T23:40:00Z|
 
 ## Gaps
 
