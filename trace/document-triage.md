@@ -19,13 +19,13 @@ to check your work.
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
-| Requirement | |
-| Scenario | |
+| Intent | process appeal timely|
+| Requirement | Auto route non other documents only|
+| Scenario | Appeal comes in late at night|
 | Feature | |
 | Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Evidence | 1 scenario (1 passed)3 steps (3 passed)|
+| Not proven by the evidence | unreadable document should rout to human|
 
 ## Gaps
 
