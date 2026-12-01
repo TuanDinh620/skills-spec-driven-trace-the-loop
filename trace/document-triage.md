@@ -30,7 +30,7 @@ ID 003-US4-AS3
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:**
+- **Scenario with no automated evidence:** 003-FR-001-review
+- **Why it matters:** it will cause incorrect routing
+- **Unconfirmed capability:** something will not work
+- **Who could confirm it:** someone will need to confirm it
